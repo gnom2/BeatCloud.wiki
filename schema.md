@@ -1,6 +1,6 @@
 # Database Schema
 
-## `users`
+## `Users`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -14,10 +14,11 @@
 
 + index on `username, unique: true`
 + index on `email, unique: true`
-+ index on `session_token, unique: true`
++ index on `session_token, unique: true` 
++ user has many tracks, comments, and likes
 
 
-## `tracks`
+## `Tracks`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
@@ -32,9 +33,10 @@
 + index on `id`
 + index on `artist_id`
 + track belongs to a `user`
++ track has many comments, likes
 
 
-## `comments`
+## `Comments`
 | column name       | data type | details                         |
 |:------------------|:---------:|:--------------------------------|
 | `id`              | integer   | not null, primary key           |
@@ -47,3 +49,20 @@
 + index on `id`
 + index on `author_id`
 + index on `track_id`
++ comment belongs to a `user`
++ comment belongs to a `track`
+
+## `likes`
+| column name       | data type | details                         |
+|:------------------|:---------:|:--------------------------------|
+| `id`              | integer   | not null, primary key           |
+| `user_id`         | integer   | not null, indexed, foreign key  |
+| `track_id`        | integer   | not null, indexed, foreign key  |  
+| `created_at`      | datetime  | not null                        |
+| `updated_at`      | datetime  | not null                        |
+
++ index on `id`
++ index on `user_id`
++ index on `track_id`
++ like belongs to a `user`
++ like belongs to a `track`
