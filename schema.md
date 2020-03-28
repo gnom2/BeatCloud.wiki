@@ -52,7 +52,7 @@
 + comment belongs to a `user`
 + comment belongs to a `track`
 
-## `likes`
+## `Likes`
 | column name       | data type | details                         |
 |:------------------|:---------:|:--------------------------------|
 | `id`              | integer   | not null, primary key           |
