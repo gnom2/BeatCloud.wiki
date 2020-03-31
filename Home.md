@@ -4,3 +4,4 @@ Welcome to the BeatCloud wiki!
 
 + [Schema](Schema)
 + [MVP list](MVP)
++ [Sample State](Sample State)
