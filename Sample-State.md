@@ -1,5 +1,6 @@
 ![](https://i.imgur.com/0C6NlVu.jpg)
 
+## Sample State
 ```javascript
 {
     entities: {
