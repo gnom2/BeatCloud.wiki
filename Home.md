@@ -1,5 +1,5 @@
 Welcome to the BeatCloud wiki!
-
+![](https://imgur.com/0C6NlVu)
 # BeatCloud Design Documents
 
 + [Schema](Schema)
