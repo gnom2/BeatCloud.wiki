@@ -6,27 +6,27 @@
      - `Main Component`
      - `Footer`
 ## Routes
-- /
+- `/`
   - Splash
-- /login
+- `/login`
   - SessionForm
-- /signup
+- `/signup`
   - SessionForm
-- /discover
+- `/discover`
   - TracklistIndex (Randomized)
     - TracklistItem
-- /users/:userId
+- `/users/:userId`
   - ProfileComponent
   - TracklistIndex
-- /tracks/upload
+- `/tracks/upload`
   - TrackForm
-- /tracks/:trackId
+- `/tracks/:trackId`
   - TrackShow
-- /stream
+- `/stream`
   - TracklistIndex (Order by date [DESC])
 
 ## Bonus Routes
-- /users/library
+- `/users/library`
   - LikeIndex
   - TracklistIndex (Personal followed)
 
