@@ -1,5 +1,3 @@
-![](https://i.imgur.com/0C6NlVu.jpg)
-
 # Frontend Routes
 ## Components
 - Root
