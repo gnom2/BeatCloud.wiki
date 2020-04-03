@@ -1,5 +1,3 @@
-![](https://i.imgur.com/0C6NlVu.jpg)
-
 #  MVP List
 
  **BeatCloud** is an online music sharing platform for both aspiring artists to host their own music and listeners to follow their favorite artists. **BeatCloud** is my fullstack project for App Academy that's intended to clone SoundCloud.
