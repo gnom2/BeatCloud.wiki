@@ -17,7 +17,7 @@
     - TracklistItem
 - `/users/:userId`
   - ProfileComponent
-  - TracklistIndex
+     - TracklistIndex
 - `/tracks/upload`
   - TrackForm
 - `/tracks/:trackId`
