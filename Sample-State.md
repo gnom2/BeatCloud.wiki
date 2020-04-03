@@ -34,7 +34,6 @@
                     title: "Blue Monday",
                     genre: "Progressive Trance",
                     description: "Above & Beyond's twist on New Order’s iconic single from 1983: ‘Blue Monday’.",
-                    imageUrl: "https://d1rgjmn2wmqeif.cloudfront.net/r/g/158968.jpg",
                     artistId: 3,
                     commentIds: [1],
                     likeIds: [4]
@@ -44,7 +43,6 @@
                     title: "We Won't Be Alone",
                     genre: "Drum & Bass",
                     description: "First song on Monstercat’s album 024 – Vanguard.",
-                    imageUrl: "https://t2.genius.com/unsafe/220x0/https%3A%2F%2Fimages.genius.com%2F631b18606f0b42c11bc479a73d5e5ab9.1000x1000x1.jpg",
                     artistId: 16,
                     commentIds: [2],
                     likeIds: [14, 19]
@@ -54,7 +52,6 @@
                     title: "Harmonic Voltage",
                     genre: "Progressive",
                     description: "Remake of Animusic's Harmonic Voltage",
-                    imageUrl: "",
                     artistId: 1,
                     commentIds: [],
                     likeIds: [11]
