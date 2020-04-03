@@ -61,7 +61,6 @@
                     title: "Communication",
                     genre: "Trance",
                     description: "When trance was at its peak, it was the simple but effective piece of piano in 'Communication' that shattered the 1999 dancefloors. ",
-                    imageUrl: "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRCS74lAT8KFwUe2t07RaPpnvY-o5_9_yQdXKPrbneO16MCewRc&usqp=CAU",
                     artistId: 2,
                     commentIds: [3],
                     likeIds: [2, 5]
