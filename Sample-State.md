@@ -7,7 +7,6 @@
                 id: 1,
                     username: "gnomee",
                     email: "gnomee@gmail.com",
-                    imageUrl: "http://www.gnomeemusic.com/profile"
                     ownedTrackIds: [24, 31],
                     ownedCommentIds: [1],
                     tracksLikeIds: [3]
@@ -16,7 +15,6 @@
                 id: 2,
                     username: "arminvbuuren",
                     email: "armin@astateoftrance.com",
-                    imageUrl: "http://www.astateoftrance.com/armin/profile"
                     ownedTrackIds: [7, 12, 29],
                     ownedCommentIds: [2, 11],
                     tracksLikeIds: [6, 24, 26]
@@ -25,7 +23,6 @@
                 id: 3,
                     username: "abovenbeyond",
                     email: "anb@anjunabeats.com",
-                    imageUrl: "http://www.anjunabeats.com/anb/profile"
                     ownedTrackIds: [3, 8, 14],
                     ownedCommentIds: [3, 17, 25],
                     tracksLikeIds: [2, 29]
