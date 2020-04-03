@@ -1,5 +1,3 @@
-![](https://i.imgur.com/0C6NlVu.jpg)
-
 # Backend Routes
 ## HTML
 + `GET /` `StaticPagesController#root`
