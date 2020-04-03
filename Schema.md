@@ -5,10 +5,12 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
-| `email`           | string    | not null, indexed, unique |         
+| `email`           | string    | not null, indexed, unique |  
+| `age`             | string    | not null                  |
+| `gender`          | string    | not null                  |
+| `description`     | text      | optional                  |       
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
-| `image_url`       | string    | optional                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
@@ -25,7 +27,6 @@
 | `title`           | string    | not null                       |
 | `genre`           | string    | not null                       |
 | `artist_id`       | integer   | not null, indexed, foreign key |  
-| `img_url`         | string    | optional, default if empty     | 
 | `description`     | text      | optional                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
