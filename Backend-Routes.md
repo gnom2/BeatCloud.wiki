@@ -4,7 +4,7 @@
 
 ## API Endpoints
 ## `Users`
-+ `GET /api/users/:id` - Returns user's profile page with list of personally uploaded tracks
++ `GET /api/users/:id` - Returns user's profile information with list of personally uploaded tracks
 + `POST /api/users` - Sign Up
 
 ## `Session`
@@ -21,8 +21,8 @@
 ## `Comments`
 + `GET /api/tracks/:track_id/comments` - Returns comments
 + `POST /api/tracks/:track_id/comments` - Creates a comment
-+ `DELETE /api/tracks/:track_id/comments/:id` - Deletes a comment
++ `DELETE /api/comments/:id` - Deletes a comment
 
 ## `Likes`
 + `POST /api/tracks/:track_id/likes` - Like a track
-+ `DELETE /api/tracks/:track_id/likes` - Unlike a track
++ `DELETE /api/likes` - Unlike a track
