@@ -7,25 +7,19 @@
                 id: 1,
                     username: "gnomee",
                     email: "gnomee@gmail.com",
-                    ownedTrackIds: [24, 31],
-                    ownedCommentIds: [1],
-                    tracksLikeIds: [3]
+                    ownedTrackIds: [24, 31]
             },
             2: {
                 id: 2,
                     username: "arminvbuuren",
                     email: "armin@astateoftrance.com",
-                    ownedTrackIds: [7, 12, 29],
-                    ownedCommentIds: [2, 11],
-                    tracksLikeIds: [6, 24, 26]
+                    ownedTrackIds: [7, 12, 29]
             },
             3: {
                 id: 3,
                     username: "abovenbeyond",
                     email: "anb@anjunabeats.com",
-                    ownedTrackIds: [3, 8, 14],
-                    ownedCommentIds: [3, 17, 25],
-                    tracksLikeIds: [2, 29]
+                    ownedTrackIds: [3, 8, 14]
             }
         },
         tracks: {
