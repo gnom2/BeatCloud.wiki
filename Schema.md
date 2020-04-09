@@ -7,7 +7,8 @@
 | `email`           | string    | not null, indexed, unique |  
 | `age`             | string    | not null                  |
 | `gender`          | string    | not null                  |
-| `description`     | text      | optional                  |       
+| `description`     | text      | optional                  |    
+| `username`        | string    | optional                  |    
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -16,6 +17,7 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true` 
 + user has many tracks, comments, and likes
++ `username` used as display name
 
 
 ## `Tracks`
